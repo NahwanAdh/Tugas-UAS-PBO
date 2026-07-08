@@ -1,0 +1,14 @@
+Taruh file driver MySQL Connector/J di folder ini dengan nama:
+
+    mysql-connector-j.jar
+
+Download di: https://dev.mysql.com/downloads/connector/j/
+(pilih "Platform Independent", extract, ambil file .jar-nya)
+
+Setelah jar ditaruh di folder lib ini:
+1. Buka project di NetBeans (project ini sudah otomatis mereferensikan
+   lib/mysql-connector-j.jar lewat nbproject/project.properties)
+2. Kalau NetBeans menandai "broken reference", klik kanan project >
+   Resolve Reference Problems > arahkan ke file jar ini.
+3. Pastikan MySQL server sudah running, lalu import database/db_klinik.sql
+   (lewat phpMyAdmin, MySQL Workbench, atau command line mysql).

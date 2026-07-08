@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="TugasUASPBO" default="default" basedir=".">
+    <description>Builds, tests, and runs the project TugasUASPBO.</description>
+    <import file="nbproject/build-impl.xml"/>
+    <!--
+    NetBeans akan otomatis membuat ulang file nbproject/build-impl.xml
+    saat project ini pertama kali dibuka di IDE.
+    -->
+</project>
